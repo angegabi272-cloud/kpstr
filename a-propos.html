@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+
+    <title>À propos · KP Strategy · Cabinet d'ingénierie financière et conseil 360°</title>
+    <meta name="description" content="Découvrez KP Strategy : notre histoire, nos valeurs, notre équipe d'experts et notre implantation en Afrique.">
+
+    <!-- FONTS PREMIUM -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BOOTSTRAP GRID ONLY -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- STYLES PERSONNALISÉS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+
+    <style>
+        /* ===== NAVIGATION REDESIGN - IDENTIQUE À INDEX ===== */
+        
+        .navbar {
+            background: rgba(10, 31, 62, 0.98);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 12px 0;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(30, 111, 111, 0.2);
+        }
+        
+        .navbar-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        
+        .navbar-brand-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-decoration: none;
+        }
+        
+        @media (min-width: 992px) {
+            .navbar-brand-wrapper {
+                flex-direction: row;
+                align-items: center;
+                gap: 1rem;
+            }
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo-img {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+        
+        .logo-text {
+            display: flex;
+            align-items: baseline;
+            gap: 0.2rem;
+        }
+        
+        .logo-k {
+            color: #0047AB;
+            font-weight: 800;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-p {
+            color: #008080;
+            font-weight: 800;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-strategy {
+            color: #6C757D;
+            font-weight: 700;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+            margin-left: 0.1rem;
+        }
+        
+        .logo-sarl {
+            color: #E9ECEF;
+            font-size: 0.8rem;
+            font-weight: 400;
+            margin-left: 0.3rem;
+        }
+        
+        .brand-description {
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.6);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 2px;
+            text-align: left;
+        }
+        
+        @media (min-width: 992px) {
+            .brand-description {
+                margin-top: 0;
+                margin-left: 0.5rem;
+                font-size: 0.65rem;
+            }
+        }
+        /* ===== BOUTON HAMBURGER À DROITE ===== */
+        
+        .navbar-toggler {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px 12px;
+            margin-left: auto;
+            order: 2;
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        .navbar-collapse {
+            flex-basis: 100%;
+            order: 3;
+        }
+        
+        @media (min-width: 992px) {
+            .navbar-toggler {
+                display: none;
+            }
+            .navbar-collapse {
+                flex-basis: auto;
+                order: 0;
+            }
+            .navbar-container {
+                flex-wrap: nowrap;
+            }
+        }
+        
+        .nav-link {
+            color: rgba(255, 255, 255, 0.8) !important;
+            font-weight: 500;
+            font-size: 0.85rem !important;
+            letter-spacing: 0.5px;
+            padding: 6px 14px !important;
+            margin: 0 2px;
+            border-radius: 30px;
+            transition: all 0.2s ease;
+            text-transform: uppercase;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: white !important;
+            background: rgba(30, 111, 111, 0.2);
+        }
+        
+        .btn-nav {
+            font-size: 0.85rem !important;
+            padding: 6px 20px !important;
+            border-width: 1px !important;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .dropdown-menu {
+            background: rgba(10, 31, 62, 0.98);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(30, 111, 111, 0.2);
+            border-radius: 12px;
+            padding: 8px;
+        }
+        
+        .dropdown-item {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        
+        .dropdown-item:hover {
+            background: rgba(30, 111, 111, 0.2);
+            color: white;
+        }
+        /* ===== RESPONSIVE NAVIGATION ===== */
+        
+        @media (max-width: 991px) {
+            .navbar {
+                padding: 10px 0;
+            }
+            .navbar-brand-wrapper {
+                width: auto;
+                max-width: calc(100% - 60px);
+            }
+            .logo-img {
+                height: 35px;
+            }
+            .logo-k,
+            .logo-p,
+            .logo-strategy {
+                font-size: 1.4rem;
+            }
+            .logo-sarl {
+                font-size: 0.7rem;
+            }
+            .brand-description {
+                font-size: 0.6rem;
+            }
+            .navbar-collapse {
+                background: rgba(10, 31, 62, 0.98);
+                border-radius: 16px;
+                padding: 16px;
+                margin-top: 16px;
+                border: 1px solid rgba(30, 111, 111, 0.2);
+            }
+            .nav-link {
+                padding: 10px 16px !important;
+                font-size: 0.9rem !important;
+            }
+            .btn-nav {
+                margin-top: 8px;
+                width: 100%;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .logo-container {
+                gap: 0.3rem;
+            }
+            .logo-img {
+                height: 30px;
+            }
+            .logo-k,
+            .logo-p,
+            .logo-strategy {
+                font-size: 1.2rem;
+            }
+            .logo-sarl {
+                font-size: 0.6rem;
+            }
+            .brand-description {
+                font-size: 0.55rem;
+            }
+        }
+        /* ===== HERO CORRIGÉ - IMAGE BOUGE NORMALEMENT ===== */
+        
+        .hero-about {
+            background: linear-gradient(145deg, rgba(10, 31, 62, 0.6), rgba(7, 22, 44, 0.55)), url('assets/img/hero/about-bg.jpg');
+            background-size: cover;
+            background-position: center 30%;
+            background-attachment: scroll;
+            background-repeat: no-repeat;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-about {
+                padding-top: 120px;
+                min-height: 70vh;
+            }
+            .hero-title {
+                font-size: 3.5rem !important;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2.8rem !important;
+            }
+            .hero-about p {
+                max-width: 100% !important;
+            }
+        }
+        /* ===== SECTIONS ALTERNÉES IMAGE/TEXTE ===== */
+        
+        .section-alternate {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .section-alternate:nth-child(even) {
+            background: #F8FAFC;
+        }
+        
+        .image-block {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -15px rgba(10, 31, 62, 0.15);
+            transition: all 0.5s ease;
+            height: 500px;
+        }
+        
+        .image-block:hover {
+            transform: scale(1.02);
+            box-shadow: 0 35px 60px -20px rgba(10, 31, 62, 0.25);
+        }
+        
+        .image-block img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .content-block {
+            padding: 2rem;
+        }
+        
+        .content-title {
+            font-family: var(--font-serif);
+            font-size: 3rem;
+            font-weight: 600;
+            color: #0A1F3E;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .content-text {
+            color: #475569;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .section-alternate {
+                padding: 60px 0;
+            }
+            .image-block {
+                height: 350px;
+                margin-bottom: 2rem;
+            }
+            .content-title {
+                font-size: 2.2rem;
+            }
+            .content-block {
+                padding: 1rem 0;
+            }
+        }
+        /* ===== BADGES ÉLÉGANTS ===== */
+        
+        .badge-premium {
+            display: inline-block;
+            color: #1E6F6F;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        
+        .badge-premium i {
+            margin-right: 0.5rem;
+            color: #1E6F6F;
+        }
+        
+        .badge-premium-light {
+            color: white;
+        }
+        
+        .badge-premium-light i {
+            color: white;
+        }
+        /* ===== STATISTIQUES ===== */
+        
+        .stats-wrapper {
+            display: flex;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-item {
+            text-align: left;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            font-family: var(--font-serif);
+            color: #0A1F3E;
+            line-height: 1;
+            margin-bottom: 0.3rem;
+        }
+        
+        .stat-label {
+            color: #64748B;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        @media (max-width: 768px) {
+            .stats-wrapper {
+                flex-wrap: wrap;
+                gap: 1.5rem;
+            }
+            .stat-item {
+                width: calc(50% - 0.75rem);
+            }
+        }
+        /* ===== GRILLE VALEURS - SANS AUCUN CADRE ===== */
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .value-item {
+            background: transparent;
+            padding: 0;
+            text-align: center;
+            border: none;
+            box-shadow: none;
+            transition: all 0.3s ease;
+        }
+        
+        .value-item:hover {
+            transform: translateY(-8px);
+        }
+        
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(30, 111, 111, 0.06);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .value-item:hover .value-icon {
+            background: #1E6F6F;
+        }
+        
+        .value-icon i {
+            font-size: 2rem;
+            color: #1E6F6F;
+            transition: all 0.3s ease;
+        }
+        
+        .value-item:hover .value-icon i {
+            color: white;
+        }
+        
+        .value-title {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #0A1F3E;
+            margin-bottom: 0.8rem;
+        }
+        
+        .value-desc {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        /* ===== GRILLE ÉQUIPE ===== */
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .team-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(10, 31, 62, 0.08);
+            transition: all 0.4s ease;
+        }
+        
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(10, 31, 62, 0.15);
+        }
+        
+        .team-image {
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .team-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2rem;
+            background: linear-gradient(to top, rgba(10, 31, 62, 0.95), transparent);
+            color: white;
+        }
+        
+        .team-name {
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+        
+        .team-role {
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        
+        .team-bio {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+        /* ===== CARTE PARTENAIRES - REMPLACE IMPLANTATION ===== */
+        
+        .partenaires-card {
+            background: linear-gradient(145deg, rgba(30, 111, 111, 0.92), rgba(21, 85, 85, 0.88)), url('assets/img/hero/partenaires-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 24px;
+            padding: 3rem;
+            color: white;
+            height: 100%;
+            border: none;
+        }
+        
+        .partenaires-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .partenaires-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.2rem;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .partenaires-list i {
+            margin-right: 1rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        /* ===== GRILLE CERTIFICATIONS - SANS AUCUN CADRE ===== */
+        
+        .certs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .cert-item {
+            text-align: center;
+            padding: 0;
+            transition: all 0.3s ease;
+            border: none;
+            background: transparent;
+        }
+        
+        .cert-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .cert-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(30, 111, 111, 0.06);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .cert-item:hover .cert-icon {
+            background: #1E6F6F;
+        }
+        
+        .cert-icon i {
+            font-size: 2rem;
+            color: #1E6F6F;
+            transition: all 0.3s ease;
+        }
+        
+        .cert-item:hover .cert-icon i {
+            color: white;
+        }
+        
+        .cert-title {
+            font-weight: 700;
+            color: #0A1F3E;
+            margin-bottom: 0.3rem;
+            font-size: 1.1rem;
+        }
+        
+        .cert-desc {
+            color: #475569;
+            font-size: 0.85rem;
+        }
+        /* ===== FONDATEUR CARD - SANS CADRE ===== */
+        
+        .founder-card {
+            background: rgba(30, 111, 111, 0.03);
+            padding: 1.5rem;
+            border-radius: 16px;
+            margin-top: 1rem;
+            border: none;
+        }
+        /* ===== CTA BANNER ===== */
+        
+        .cta-banner {
+            background: #1E6F6F;
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-title {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .cta-banner {
+                padding: 60px 0;
+            }
+            .cta-title {
+                font-size: 2.2rem;
+            }
+        }
+        /* ===== RESPONSIVE ===== */
+        
+        @media (max-width: 992px) {
+            .values-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .certs-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .content-title {
+                font-size: 2.5rem;
+            }
+            .hero-title {
+                font-size: 4rem !important;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+            .certs-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVIGATION REDESIGN - IDENTIQUE À INDEX
+         ======================================== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container navbar-container">
+            <!-- Logo + Description -->
+            <a class="navbar-brand-wrapper" href="index.html">
+                <div class="logo-container">
+                    <img src="assets/img/logo/logo.jpg" alt="KP Strategy" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-k">K</span>
+                        <span class="logo-p">P</span>
+                        <span class="logo-strategy">Strategy</span>
+                        <span class="logo-sarl">Sarl</span>
+                    </div>
+                </div>
+                <span class="brand-description">Ingénierie financière & conseil 360°</span>
+            </a>
+
+            <!-- BOUTON HAMBURGER - TOUJOURS À DROITE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="services/accompagnement-financement.html">Accompagnement au financement</a></li>
+                            <li><a class="dropdown-item" href="services/audit-organisationnel.html">Audit organisationnel</a></li>
+                            <li><a class="dropdown-item" href="services/audit-agios-bancaires.html">Audit des agios bancaires</a></li>
+                            <li><a class="dropdown-item" href="services/audit-controle-interne.html">Audit & contrôle interne</a></li>
+                            <li><a class="dropdown-item" href="services/fiscal-cnps-douane.html">Fiscal & CNPS/Douane</a></li>
+                            <li><a class="dropdown-item" href="services/strategie-commerciale-marketing.html">Stratégie commerciale & marketing</a></li>
+                            <li><a class="dropdown-item" href="services/supply-chain.html">Supply Chain</a></li>
+                            <li><a class="dropdown-item" href="services/ressources-humaines.html">Ressources humaines</a></li>
+                            <li><a class="dropdown-item" href="services/systemes-information.html">Systèmes d'information</a></li>
+                            <li><a class="dropdown-item" href="services/formations.html">Formations</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="a-propos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="personnel.html">Notre équipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-light rounded-pill px-4 btn-nav" href="client-space/login.html">
+                            <i class="fas fa-lock me-2"></i>Espace clients
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO - MAINTENANT L'IMAGE BOUGE AVEC LE SCROLL
+         ======================================== -->
+    <section class="hero-about">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="badge-premium badge-premium-light">
+                        <i class="fas fa-building me-2"></i> NOTRE CABINET
+                    </span>
+                    <h1 class="hero-title" style="font-size: 5rem; margin-top: 1.5rem; margin-bottom: 2rem; color: white; font-family: var(--font-serif);">
+                        L'expertise<br>en mouvement
+                    </h1>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 1.2rem; max-width: 70%; margin-left: auto; margin-right: auto; line-height: 1.7;">
+                        Depuis 2018, nous accompagnons les entreprises dans leur transformation financière, stratégique et opérationnelle, avec une approche 360°.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION 1 - HISTOIRE (IMAGE À GAUCHE / TEXTE À DROITE)
+         ======================================== -->
+    <section class="section-alternate">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="image-block">
+                        <img src="assets/img/about/histoire.jpg" alt="Notre bureau">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="content-block">
+                        <span class="badge-premium">
+                            <i class="fas fa-history me-2"></i> NOTRE HISTOIRE
+                        </span>
+                        <h2 class="content-title">Un cabinet né de l'expertise terrain</h2>
+                        <p class="content-text">
+                            Fondé par des professionnels issus des grands cabinets d'audit et de conseil,
+                            <strong style="color: #0A1F3E;">KP Strategy</strong> répond à un constat simple : les entreprises ont besoin d'un accompagnement sur-mesure, agile et pragmatique.
+                        </p>
+                        <p class="content-text">
+                            Notre mission : vous accompagner dans vos recherches de financement et dans l'optimisation de vos performances à 360°, avec des professionnels aguerris pour une expertise de proximité.
+                        </p>
+                        <div class="stats-wrapper">
+                            <div class="stat-item">
+                                <div class="stat-number">2018</div>
+                                <div class="stat-label">Année de création</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Pays</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">15</div>
+                                <div class="stat-label">Experts</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION 2 - VISION (TEXTE À GAUCHE / IMAGE À DROITE)
+         ======================================== -->
+    <section class="section-alternate">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-1 order-2" data-aos="fade-right">
+                    <div class="content-block">
+                        <span class="badge-premium">
+                            <i class="fas fa-eye me-2"></i> NOTRE VISION
+                        </span>
+                        <h2 class="content-title">L'excellence au service de la stratégie</h2>
+                        <p class="content-text">
+                            Notre ambition est d'apporter aux entreprises africaines les mêmes standards d'excellence que ceux des plus grands cabinets internationaux, avec une connaissance intime du tissu économique local.
+                        </p>
+                        <p class="content-text">
+                            Nous croyons en une approche collaborative et transparente, où chaque mission est construite sur mesure en fonction des objectifs et des contraintes spécifiques de nos clients.
+                        </p>
+                        <div class="founder-card">
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="width: 50px; height: 50px; background: #1E6F6F; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <span style="color: white; font-weight: 700; font-size: 1.2rem;">JK</span>
+                                </div>
+                                <div>
+                                    <p style="color: #0A1F3E; font-weight: 700; margin-bottom: 0.1rem; font-size: 1.1rem;">Jean-Pierre KAMGA</p>
+                                    <p style="color: #475569; margin-bottom: 0; font-size: 0.9rem;">Associé fondateur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1" data-aos="fade-left">
+                    <div class="image-block">
+                        <img src="assets/img/about/vision.jpg" alt="Conférence">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION VALEURS - SANS CADRE
+         ======================================== -->
+    <section style="padding: 100px 0; background: #F8FAFC;">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge-premium">
+                        <i class="fas fa-gem me-2"></i> NOTRE ADN
+                    </span>
+                    <h2 style="font-family: var(--font-serif); font-size: 3rem; font-weight: 600; color: #0A1F3E; margin-bottom: 1.5rem;">
+                        Des valeurs qui guident notre action
+                    </h2>
+                    <p style="color: #475569; font-size: 1.2rem;">
+                        Quatre principes fondamentaux qui animent notre cabinet au quotidien.
+                    </p>
+                </div>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-item" data-aos="fade-up">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="value-title">Proximité</h3>
+                    <p class="value-desc">Une relation de confiance basée sur l'écoute et la disponibilité.</p>
+                </div>
+                <div class="value-item" data-aos="fade-up" data-aos-delay="50">
+                    <div class="value-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="value-title">Excellence</h3>
+                    <p class="value-desc">La rigueur professionnelle au service de résultats concrets.</p>
+                </div>
+                <div class="value-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="value-title">Innovation</h3>
+                    <p class="value-desc">Anticipation des évolutions et solutions sur-mesure.</p>
+                </div>
+                <div class="value-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="value-icon">
+                        <i class="fas fa-arrows-spread"></i>
+                    </div>
+                    <h3 class="value-title">Pragmatisme</h3>
+                    <p class="value-desc">Des recommandations concrètes et actionnables.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION ÉQUIPE (APERÇU)
+         ======================================== -->
+    <section style="padding: 100px 0; background: white;">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8">
+                    <span class="badge-premium">
+                        <i class="fas fa-users me-2"></i> LEADERSHIP
+                    </span>
+                    <h2 style="font-family: var(--font-serif); font-size: 3rem; font-weight: 600; color: #0A1F3E; margin: 1.5rem 0 1rem;">
+                        Une équipe de professionnels expérimentés
+                    </h2>
+                    <p style="color: #475569; font-size: 1.2rem; max-width: 80%;">
+                        Experts reconnus dans leurs domaines, alliant expérience internationale et connaissance du tissu économique local.
+                    </p>
+                </div>
+            </div>
+
+            <div class="team-grid">
+                <!-- ASSOCIÉ 1 -->
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-image" style="background-image: linear-gradient(145deg, rgba(10,31,62,0.4), rgba(7,22,44,0.6)), url('assets/img/team/jean-pierre-kamga.jpg');">
+                        <div class="team-overlay">
+                            <h3 class="team-name">Jean-Pierre KAMGA</h3>
+                            <p class="team-role">Associé fondateur</p>
+                            <p class="team-bio">Expert-comptable · 15 ans</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- ASSOCIÉ 2 -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="team-image" style="background-image: linear-gradient(145deg, rgba(10,31,62,0.4), rgba(7,22,44,0.6)), url('assets/img/team/fatima-ndiaye.jpg');">
+                        <div class="team-overlay">
+                            <h3 class="team-name">Fatima NDIAYE</h3>
+                            <p class="team-role">Associée · Conseil & Stratégie</p>
+                            <p class="team-bio">Docteur en gestion · 12 ans</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- ASSOCIÉ 3 -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image" style="background-image: linear-gradient(145deg, rgba(10,31,62,0.4), rgba(7,22,44,0.6)), url('assets/img/team/alain-bekolo.jpg');">
+                        <div class="team-overlay">
+                            <h3 class="team-name">Alain BEKOLO</h3>
+                            <p class="team-role">Associé · Audit & Systèmes</p>
+                            <p class="team-bio">Ingénieur IT · 10 ans</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 pt-4">
+                <a href="personnel.html" class="btn btn-outline-dark btn-lg px-5 py-3 rounded-pill" style="border-width: 1px; border-color: #0A1F3E; color: #0A1F3E; background: transparent;">
+                    Voir toute l'équipe <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION PARTENAIRES (ANCIENNE SECTION IMPLANTATION)
+         ======================================== -->
+    <section class="section-alternate">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="image-block" style="height: 450px;">
+                        <img src="assets/img/about/partenaires.jpg" alt="Partenaires KP Strategy">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="content-block">
+                        <span class="badge-premium">
+                            <i class="fas fa-handshake me-2"></i> NOS PARTENAIRES
+                        </span>
+                        <h2 class="content-title">Un réseau de confiance</h2>
+                        <p class="content-text">
+                            Nous intervenons dans toute la zone CEMAC et développons des partenariats solides en Afrique de l'Ouest et en Europe pour répondre aux besoins internationaux de nos clients.
+                        </p>
+                        <div class="partenaires-list mt-4">
+                            <div class="d-flex align-items-center mb-4">
+                                <div style="width: 50px; height: 50px; background: rgba(30,111,111,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-right: 1rem;">
+                                    <i class="fas fa-handshake" style="color: #1E6F6F; font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="color: #0A1F3E; font-weight: 700; margin-bottom: 0.1rem;">GESTION PLUS</h5>
+                                    <p style="color: #475569; margin-bottom: 0;">France · Partenaire stratégique</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4">
+                                <div style="width: 50px; height: 50px; background: rgba(30,111,111,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-right: 1rem;">
+                                    <i class="fas fa-handshake" style="color: #1E6F6F; font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="color: #0A1F3E; font-weight: 700; margin-bottom: 0.1rem;">Africa Legal Network</h5>
+                                    <p style="color: #475569; margin-bottom: 0;">Sénégal · Conseil juridique</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4">
+                                <div style="width: 50px; height: 50px; background: rgba(30,111,111,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-right: 1rem;">
+                                    <i class="fas fa-handshake" style="color: #1E6F6F; font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="color: #0A1F3E; font-weight: 700; margin-bottom: 0.1rem;">PanAfrican Audit Group</h5>
+                                    <p style="color: #475569; margin-bottom: 0;">Maroc · Audit & Conformité</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION CERTIFICATIONS - SANS CADRE
+         ======================================== -->
+    <section style="padding: 100px 0; background: #F8FAFC;">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge-premium">
+                        <i class="fas fa-certificate me-2"></i> AGRÉMENTS
+                    </span>
+                    <h2 style="font-family: var(--font-serif); font-size: 3rem; font-weight: 600; color: #0A1F3E; margin-bottom: 1.5rem;">
+                        Reconnaissances et certifications
+                    </h2>
+                    <p style="color: #475569; font-size: 1.2rem;">
+                        Des agréments officiels qui garantissent notre expertise et notre conformité.
+                    </p>
+                </div>
+            </div>
+
+            <div class="certs-grid">
+                <div class="cert-item" data-aos="fade-up">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h5 class="cert-title">Agrément RH</h5>
+                    <p class="cert-desc">Ministère du Travail</p>
+                </div>
+                <div class="cert-item" data-aos="fade-up" data-aos-delay="50">
+                    <div class="cert-icon">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h5 class="cert-title">Agrément API</h5>
+                    <p class="cert-desc">API Cameroun</p>
+                </div>
+                <div class="cert-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h5 class="cert-title">Conformité OHADA</h5>
+                    <p class="cert-desc">SYSCOHADA révisé</p>
+                </div>
+                <div class="cert-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="cert-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h5 class="cert-title">Membre OEC</h5>
+                    <p class="cert-desc">Ordre des Experts-Comptables</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION CTA
+         ======================================== -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <span class="badge-premium badge-premium-light">
+                        <i class="fas fa-handshake me-2"></i> CONSULTATION
+                    </span>
+                    <h2 class="cta-title">
+                        Vous avez un projet ?
+                    </h2>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 1.2rem; margin-bottom: 2.5rem;">
+                        Notre équipe est à votre disposition pour échanger sur vos enjeux.
+                    </p>
+                    <a href="contact.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill" style="background: white; color: #0A1F3E; font-weight: 600; border: none;">
+                        <i class="fas fa-handshake me-2"></i> Demander une consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div style="display: flex; align-items: baseline; gap: 0.2rem; margin-bottom: 1.5rem;">
+                        <span style="color: #0047AB; font-weight: 800; font-size: 1.8rem; letter-spacing: -0.5px;">K</span>
+                        <span style="color: #008080; font-weight: 800; font-size: 1.8rem; letter-spacing: -0.5px;">P</span>
+                        <span style="color: #6C757D; font-weight: 700; font-size: 1.8rem; letter-spacing: -0.5px; margin-left: 0.1rem;">Strategy</span>
+                        <span style="color: #E9ECEF; font-size: 0.9rem; font-weight: 400; margin-left: 0.3rem;">Sarl</span>
+                    </div>
+
+                    <p style="color: rgba(248,250,252,0.6); margin-bottom: 2rem; line-height: 1.8;">
+                        Cabinet pluridisciplinaire spécialisé dans l'ingénierie financière. Des professionnels aguerris pour une expertise de proximité.
+                    </p>
+
+                    <div class="d-flex gap-3">
+                        <a href="#" style="color: rgba(248,250,252,0.5);"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" style="color: rgba(248,250,252,0.5);"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: rgba(248,250,252,0.5);"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h5 style="color: white; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: 1px;">Liens</h5>
+                    <ul class="list-unstyled">
+                        <li style="margin-bottom: 0.8rem;"><a href="index.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Accueil</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="a-propos.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">À propos</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="personnel.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Notre équipe</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="actualites.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Actualités</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="contact.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5 style="color: white; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: 1px;">Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="services/accompagnement-financement.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Accompagnement financement</a></li>
+                        <li><a href="services/audit-organisationnel.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Audit organisationnel</a></li>
+                        <li><a href="services/audit-agios-bancaires.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Audit des agios bancaires</a></li>
+                        <li><a href="services/audit-controle-interne.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Audit & contrôle interne</a></li>
+                        <li><a href="services/fiscal-cnps-douane.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Fiscal & CNPS/Douane</a></li>
+                        <li><a href="services/strategie-commerciale-marketing.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Stratégie commerciale</a></li>
+                        <li><a href="services/supply-chain.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Supply Chain</a></li>
+                        <li><a href="services/ressources-humaines.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Ressources humaines</a></li>
+                        <li><a href="services/systemes-information.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Systèmes d'information</a></li>
+                        <li><a href="services/formations.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Formations</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5 style="color: white; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: 1px;">Contact</h5>
+                    <ul class="list-unstyled">
+                        <li style="color: rgba(248,250,252,0.6); margin-bottom: 1rem; display: flex;">
+                            <i class="fas fa-map-marker-alt me-2" style="color: #1E6F6F;"></i>
+                            <span>Akwa, ancienne pharmacie<br>Douala, Cameroun</span>
+                        </li>
+                        <li style="color: rgba(248,250,252,0.6); margin-bottom: 1rem;">
+                            <i class="fas fa-phone-alt me-2" style="color: #1E6F6F;"></i>
+                            <a href="tel:+237699658789" style="color: rgba(248,250,252,0.6); text-decoration: none;">+237 699 658 789</a>
+                        </li>
+                        <li style="color: rgba(248,250,252,0.6); margin-bottom: 1rem;">
+                            <i class="fas fa-envelope me-2" style="color: #1E6F6F;"></i>
+                            <a href="mailto:contact@kpstrategy.cm" style="color: rgba(248,250,252,0.6); text-decoration: none;">contact@kpstrategy.cm</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.06); margin: 3rem 0 2rem;">
+
+            <div class="row">
+                <div class="col text-center">
+                    <p style="color: rgba(248,250,252,0.4); font-size: 0.9rem;">
+                        © 2026 KP Strategy SARL — Tous droits réservés. | RC: DLA/2026/XXX | NIU: M0123456789A
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+{
+    "name": "KP Strategy - Cabinet d'ingénierie financière et conseil 360°",
+    "short_name": "KP Strategy",
+    "description": "Cabinet pluridisciplinaire de conseil en stratégie financière, audit, organisation et formation. Accompagnement des entreprises en Afrique et à l'international.",
+    "lang": "fr",
+    "dir": "ltr",
+    "theme_color": "#0A1F3E",
+    "background_color": "#F8FAFC",
+    "orientation": "any",
+    "display": "standalone",
+    "start_url": "/",
+    "scope": "/",
+    "categories": ["business", "finance", "consulting", "audit", "formation"],
+    "icons": [{
+            "src": "assets/img/favicon/android-icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "density": "4.0"
+        },
+        {
+            "src": "assets/img/favicon/favicon-96x96.png",
+            "sizes": "96x96",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/img/favicon/favicon-32x32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/img/favicon/favicon-16x16.png",
+            "sizes": "16x16",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/img/favicon/apple-icon-180x180.png",
+            "sizes": "180x180",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "shortcuts": [{
+            "name": "Services",
+            "short_name": "Services",
+            "description": "Découvrir nos 10 domaines d'expertise",
+            "url": "/services/",
+            "icons": [{
+                "src": "assets/img/favicon/favicon-96x96.png",
+                "sizes": "96x96"
+            }]
+        },
+        {
+            "name": "Contact",
+            "short_name": "Contact",
+            "description": "Nous contacter et demander une consultation",
+            "url": "/contact.html",
+            "icons": [{
+                "src": "assets/img/favicon/favicon-96x96.png",
+                "sizes": "96x96"
+            }]
+        }
+    ]
+}

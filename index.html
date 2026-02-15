@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+
+    <title>KP Strategy · Cabinet d'ingénierie financière et conseil 360°</title>
+    <meta name="description" content="Cabinet pluridisciplinaire spécialisé dans l'ingénierie financière, l'audit organisationnel, la fiscalité, la supply chain et le conseil stratégique. Accompagnement des entreprises en Afrique et à l'international.">
+
+    <!-- FONTS PREMIUM -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BOOTSTRAP GRID ONLY -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- STYLES PERSONNALISÉS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+
+    <style>
+        /* ===== NAVIGATION REDESIGN ===== */
+        
+        .navbar {
+            background: rgba(10, 31, 62, 0.98);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 12px 0;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(30, 111, 111, 0.2);
+        }
+        
+        .navbar-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        
+        .navbar-brand-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-decoration: none;
+        }
+        
+        @media (min-width: 992px) {
+            .navbar-brand-wrapper {
+                flex-direction: row;
+                align-items: center;
+                gap: 1rem;
+            }
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo-img {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+        
+        .logo-text {
+            display: flex;
+            align-items: baseline;
+            gap: 0.2rem;
+        }
+        
+        .logo-k {
+            color: #0047AB;
+            font-weight: 800;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-p {
+            color: #008080;
+            font-weight: 800;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-strategy {
+            color: #6C757D;
+            font-weight: 700;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+            margin-left: 0.1rem;
+        }
+        
+        .logo-sarl {
+            color: #E9ECEF;
+            font-size: 0.8rem;
+            font-weight: 400;
+            margin-left: 0.3rem;
+        }
+        
+        .brand-description {
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.6);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 2px;
+            text-align: left;
+        }
+        
+        @media (min-width: 992px) {
+            .brand-description {
+                margin-top: 0;
+                margin-left: 0.5rem;
+                font-size: 0.65rem;
+            }
+        }
+        /* ===== BOUTON HAMBURGER À DROITE ===== */
+        
+        .navbar-toggler {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px 12px;
+            margin-left: auto;
+            order: 2;
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        .navbar-collapse {
+            flex-basis: 100%;
+            order: 3;
+        }
+        
+        @media (min-width: 992px) {
+            .navbar-toggler {
+                display: none;
+            }
+            .navbar-collapse {
+                flex-basis: auto;
+                order: 0;
+            }
+            .navbar-container {
+                flex-wrap: nowrap;
+            }
+        }
+        
+        .nav-link {
+            color: rgba(255, 255, 255, 0.8) !important;
+            font-weight: 500;
+            font-size: 0.85rem !important;
+            letter-spacing: 0.5px;
+            padding: 6px 14px !important;
+            margin: 0 2px;
+            border-radius: 30px;
+            transition: all 0.2s ease;
+            text-transform: uppercase;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: white !important;
+            background: rgba(30, 111, 111, 0.2);
+        }
+        
+        .btn-nav {
+            font-size: 0.85rem !important;
+            padding: 6px 20px !important;
+            border-width: 1px !important;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .dropdown-menu {
+            background: rgba(10, 31, 62, 0.98);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(30, 111, 111, 0.2);
+            border-radius: 12px;
+            padding: 8px;
+        }
+        
+        .dropdown-item {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        
+        .dropdown-item:hover {
+            background: rgba(30, 111, 111, 0.2);
+            color: white;
+        }
+        /* ===== RESPONSIVE NAVIGATION ===== */
+        
+        @media (max-width: 991px) {
+            .navbar {
+                padding: 10px 0;
+            }
+            .navbar-brand-wrapper {
+                width: auto;
+                max-width: calc(100% - 60px);
+            }
+            .logo-img {
+                height: 35px;
+            }
+            .logo-k,
+            .logo-p,
+            .logo-strategy {
+                font-size: 1.4rem;
+            }
+            .logo-sarl {
+                font-size: 0.7rem;
+            }
+            .brand-description {
+                font-size: 0.6rem;
+            }
+            .navbar-collapse {
+                background: rgba(10, 31, 62, 0.98);
+                border-radius: 16px;
+                padding: 16px;
+                margin-top: 16px;
+                border: 1px solid rgba(30, 111, 111, 0.2);
+            }
+            .nav-link {
+                padding: 10px 16px !important;
+                font-size: 0.9rem !important;
+            }
+            .btn-nav {
+                margin-top: 8px;
+                width: 100%;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .logo-container {
+                gap: 0.3rem;
+            }
+            .logo-img {
+                height: 30px;
+            }
+            .logo-k,
+            .logo-p,
+            .logo-strategy {
+                font-size: 1.2rem;
+            }
+            .logo-sarl {
+                font-size: 0.6rem;
+            }
+            .brand-description {
+                font-size: 0.6rem;
+            }
+        }
+        /* ===== HERO CORRIGÉ - IMAGE BOUGE NORMALEMENT ===== */
+        
+        .hero-index {
+            background: linear-gradient(145deg, rgba(10, 31, 62, 0.5), rgba(7, 22, 44, 0.45)), url('assets/css/img/image1.png');
+            background-size: cover;
+            background-position: center 30%;
+            background-attachment: scroll;
+            background-repeat: no-repeat;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding-top: 120px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-index {
+                padding-top: 140px;
+                padding-bottom: 60px;
+                min-height: auto;
+            }
+        }
+        /* ===== RESTE DU STYLE ===== */
+        
+        .section-alternate {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .section-alternate:nth-child(even) {
+            background: #F8FAFC;
+        }
+        
+        .image-block {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -15px rgba(10, 31, 62, 0.15);
+            transition: all 0.5s ease;
+            height: 500px;
+        }
+        
+        .image-block:hover {
+            transform: scale(1.02);
+            box-shadow: 0 35px 60px -20px rgba(10, 31, 62, 0.25);
+        }
+        
+        .image-block img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .content-block {
+            padding: 2rem;
+        }
+        
+        .content-title {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            font-weight: 600;
+            color: #0A1F3E;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .content-text {
+            color: #475569;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .service-item {
+            background: transparent;
+            padding: 0;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: none;
+            position: relative;
+        }
+        
+        .service-item:hover {
+            transform: translateY(-8px);
+        }
+        
+        .service-icon {
+            font-size: 2.2rem;
+            color: #1E6F6F;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .service-item:hover .service-icon {
+            color: #0047AB;
+            transform: scale(1.1);
+        }
+        
+        .service-title {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #0A1F3E;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        .service-desc {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-link {
+            color: #1E6F6F;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid transparent;
+            padding-bottom: 2px;
+        }
+        
+        .service-link:hover {
+            color: #0047AB;
+            border-bottom-color: #0047AB;
+        }
+        
+        .service-link i {
+            font-size: 0.8rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-link:hover i {
+            transform: translateX(5px);
+        }
+        
+        .stats-wrapper {
+            display: flex;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        .stat-item {
+            text-align: left;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            font-family: var(--font-serif);
+            color: white;
+            line-height: 1;
+            margin-bottom: 0.3rem;
+        }
+        
+        .stat-label {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .badge-premium {
+            display: inline-block;
+            color: #1E6F6F;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        
+        .badge-premium i {
+            margin-right: 0.5rem;
+            color: #1E6F6F;
+        }
+        
+        .badge-premium-light {
+            color: white;
+        }
+        
+        .badge-premium-light i {
+            color: white;
+        }
+        
+        .testimonial-section {
+            background: linear-gradient(145deg, rgba(10, 31, 62, 0.9), rgba(7, 22, 44, 0.85)), url('assets/img/hero/meeting-conseil.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            color: white;
+        }
+        
+        .testimonial-card {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .testimonial-quote {
+            font-size: 3rem;
+            color: #1E6F6F;
+            opacity: 0.5;
+            margin-bottom: 2rem;
+        }
+        
+        .testimonial-text {
+            font-size: 1.4rem;
+            line-height: 1.7;
+            font-style: italic;
+            margin-bottom: 2rem;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .testimonial-avatar {
+            width: 70px;
+            height: 70px;
+            background: #1E6F6F;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .testimonial-avatar span {
+            color: white;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        .testimonial-author-info h5 {
+            color: white;
+            margin-bottom: 0.2rem;
+            font-size: 1.2rem;
+        }
+        
+        .testimonial-author-info p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 0;
+        }
+        
+        .clients-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+        
+        .client-item {
+            text-align: center;
+            padding: 0;
+        }
+        
+        .client-logo {
+            max-height: 60px;
+            width: auto;
+            opacity: 0.6;
+            filter: grayscale(1);
+            transition: all 0.4s ease;
+        }
+        
+        .client-logo:hover {
+            opacity: 1;
+            filter: grayscale(0);
+            transform: scale(1.05);
+        }
+        
+        .cta-banner {
+            background: linear-gradient(145deg, #1E6F6F, #155555);
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-title {
+            font-family: var(--font-serif);
+            font-size: 3rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        /* ===== RESPONSIVE ===== */
+        
+        @media (max-width: 992px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+            .clients-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .content-title {
+                font-size: 2.2rem;
+            }
+            .hero-title {
+                font-size: 3.5rem !important;
+            }
+            .stats-wrapper {
+                gap: 2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .section-alternate {
+                padding: 60px 0;
+            }
+            .image-block {
+                height: 350px;
+                margin-bottom: 2rem;
+            }
+            .content-title {
+                font-size: 2rem;
+            }
+            .content-block {
+                padding: 1rem 0;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .service-title {
+                font-size: 1.4rem;
+            }
+            .stats-wrapper {
+                flex-wrap: wrap;
+                gap: 1.5rem;
+            }
+            .stat-item {
+                width: calc(50% - 0.75rem);
+            }
+            .stat-number {
+                font-size: 2rem;
+            }
+            .testimonial-section {
+                padding: 60px 0;
+            }
+            .testimonial-text {
+                font-size: 1.2rem;
+            }
+            .cta-banner {
+                padding: 60px 0;
+            }
+            .cta-title {
+                font-size: 2.2rem;
+            }
+            .hero-title {
+                font-size: 2.8rem !important;
+            }
+            .hero-subtitle {
+                font-size: 2.2rem !important;
+            }
+            .hero-index p {
+                max-width: 100% !important;
+            }
+            .clients-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2.2rem !important;
+            }
+            .hero-subtitle {
+                font-size: 1.8rem !important;
+            }
+            .d-flex.gap-4 {
+                flex-direction: column;
+                gap: 1rem !important;
+            }
+            .btn-lg {
+                width: 100%;
+            }
+            .stats-wrapper {
+                gap: 1rem;
+            }
+            .stat-item {
+                width: 100%;
+            }
+        }
+        
+        .container {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        
+        @media (min-width: 1600px) {
+            .container {
+                max-width: 1400px;
+            }
+            html {
+                font-size: 18px;
+            }
+        }
+        
+        .hero-title {
+            font-size: 4.8rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 3.8rem;
+        }
+        
+        @media (max-width: 1200px) {
+            .hero-title {
+                font-size: 4rem;
+            }
+            .hero-subtitle {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVIGATION REDESIGN - BOUTON À DROITE
+         ======================================== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container navbar-container">
+            <!-- Logo + Description -->
+            <a class="navbar-brand-wrapper" href="index.html">
+                <div class="logo-container">
+                    <img src="assets/img/logo/logo.jpg" alt="KP Strategy" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-k">K</span>
+                        <span class="logo-p">P</span>
+                        <span class="logo-strategy">Strategy</span>
+                        <span class="logo-sarl">Sarl</span>
+                    </div>
+                </div>
+                <span class="brand-description">Ingénierie financière & conseil 360°</span>
+            </a>
+
+            <!-- BOUTON HAMBURGER - TOUJOURS À DROITE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="services/accompagnement-financement.html">Accompagnement au financement</a></li>
+                            <li><a class="dropdown-item" href="services/audit-organisationnel.html">Audit organisationnel</a></li>
+                            <li><a class="dropdown-item" href="services/audit-agios-bancaires.html">Audit des agios bancaires</a></li>
+                            <li><a class="dropdown-item" href="services/audit-controle-interne.html">Audit & contrôle interne</a></li>
+                            <li><a class="dropdown-item" href="services/fiscal-cnps-douane.html">Fiscal & CNPS/Douane</a></li>
+                            <li><a class="dropdown-item" href="services/strategie-commerciale-marketing.html">Stratégie commerciale & marketing</a></li>
+                            <li><a class="dropdown-item" href="services/supply-chain.html">Supply Chain</a></li>
+                            <li><a class="dropdown-item" href="services/ressources-humaines.html">Ressources humaines</a></li>
+                            <li><a class="dropdown-item" href="services/systemes-information.html">Systèmes d'information</a></li>
+                            <li><a class="dropdown-item" href="services/formations.html">Formations</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="a-propos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="personnel.html">Notre équipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-light rounded-pill px-4 btn-nav" href="client-space/login.html">
+                            <i class="fas fa-lock me-2"></i>Espace clients
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO - MAINTENANT L'IMAGE BOUGE AVEC LE SCROLL
+         ======================================== -->
+    <section class="hero-index">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="badge-premium badge-premium-light">
+                        <i class="fas fa-briefcase me-2"></i> CABINET PLURIDISCIPLINAIRE
+                    </span>
+                    <h1 class="hero-title" style="font-weight: 700; color: white; margin-top: 1.5rem; margin-bottom: 1.5rem; font-family: var(--font-serif);">
+                        Des professionnels<br>aguerris,
+                    </h1>
+                    <h2 class="hero-subtitle" style="font-weight: 600; color: white; margin-bottom: 2rem; font-family: var(--font-serif);">
+                        <span style="border-bottom: 3px solid #1E6F6F; padding-bottom: 10px;">une expertise de proximité</span>
+                    </h2>
+                    <p style="color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 70%; margin-bottom: 3rem; line-height: 1.8;">
+                        Nous accompagnons les entreprises dans leurs recherches de financement, l'optimisation de leurs performances et la sécurisation de leurs opérations à 360°.
+                    </p>
+
+                    <div class="d-flex gap-4">
+                        <a href="services/index.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill" style="background: #1E6F6F; border: none; font-weight: 600;">
+                            <i class="fas fa-briefcase me-2"></i>Nos services
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill" style="border-width: 1px; font-weight: 600;">
+                            <i class="fas fa-calendar-check me-2"></i>Consultation
+                        </a>
+                    </div>
+
+                    <div class="stats-wrapper">
+                        <div class="stat-item">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label">Ans d'expérience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10</div>
+                            <div class="stat-label">Domaines</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Experts</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION 1 - NOTRE APPROCHE (IMAGE À GAUCHE / TEXTE À DROITE)
+         ======================================== -->
+    <section class="section-alternate">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="image-block" style="height: 500px;">
+                        <img src="assets/img/hero/approche.jpg" alt="Notre équipe de conseil">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="content-block">
+                        <span class="badge-premium">
+                            <i class="fas fa-quote-right me-2"></i> NOTRE APPROCHE
+                        </span>
+                        <h2 class="content-title">Une expertise pluridisciplinaire à votre service</h2>
+                        <p class="content-text">
+                            <strong style="color: #0A1F3E;">KP Strategy</strong> est une société pluridisciplinaire spécialisée dans l'ingénierie financière qui vous accompagne dans vos recherches de financement et dans l'optimisation de vos performances
+                            à 360°.
+                        </p>
+                        <p class="content-text">
+                            Des professionnels aguerris pour une expertise de proximité ! Nous mettons à votre disposition notre savoir-faire pour vous aider à atteindre vos objectifs stratégiques.
+                        </p>
+                        <a href="a-propos.html" class="btn btn-outline-dark btn-lg px-4 py-2 rounded-pill" style="border-width: 1px; border-color: #0A1F3E; color: #0A1F3E; background: transparent; margin-top: 1rem;">
+                            Découvrir notre cabinet <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICES - GRILLE DES 10 SERVICES
+         ======================================== -->
+    <section style="padding: 100px 0; background: white;">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge-premium">
+                        <i class="fas fa-bolt me-2"></i> NOTRE EXPERTISE
+                    </span>
+                    <h2 style="font-family: var(--font-serif); font-size: 3.2rem; font-weight: 600; color: #0A1F3E; margin-bottom: 1.5rem;">
+                        Services à haute valeur ajoutée
+                    </h2>
+                    <p style="color: #475569; font-size: 1.2rem;">
+                        Une approche sur-mesure pour répondre aux enjeux stratégiques de votre entreprise.
+                    </p>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <!-- SERVICE 1 - Accompagnement financement -->
+                <div class="service-item" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3 class="service-title">Accompagnement au financement</h3>
+                    <p class="service-desc">Montage de plans d'affaires, recherche d'investisseurs, accès aux financements innovants.</p>
+                    <a href="services/accompagnement-financement.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 2 - Audit organisationnel -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="50">
+                    <div class="service-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3 class="service-title">Audit organisationnel</h3>
+                    <p class="service-desc">Structure et amélioration des fonctions internes pour une meilleure efficacité.</p>
+                    <a href="services/audit-organisationnel.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 3 - Audit des agios bancaires -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="service-title">Audit des agios bancaires</h3>
+                    <p class="service-desc">Analyse des frais bancaires, détection des anomalies, optimisation des coûts.</p>
+                    <a href="services/audit-agios-bancaires.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 4 - Audit & contrôle interne -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title">Audit & contrôle interne</h3>
+                    <p class="service-desc">Évaluation des dispositifs de contrôle, renforcement de la transparence et conformité.</p>
+                    <a href="services/audit-controle-interne.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 5 - Fiscal & CNPS/Douane -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h3 class="service-title">Fiscal & CNPS/Douane</h3>
+                    <p class="service-desc">Gestion des risques fiscaux, assistance CNPS, conformité douanière.</p>
+                    <a href="services/fiscal-cnps-douane.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 6 - Stratégie commerciale & marketing -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="250">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="service-title">Stratégie commerciale & marketing</h3>
+                    <p class="service-desc">Solutions pour booster vos ventes, votre image de marché et votre notoriété.</p>
+                    <a href="services/strategie-commerciale-marketing.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 7 - Supply Chain -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="service-title">Supply Chain</h3>
+                    <p class="service-desc">Optimisation des flux logistiques, gestion des approvisionnements et distribution.</p>
+                    <a href="services/supply-chain.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 8 - Ressources humaines -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="350">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-title">Ressources humaines</h3>
+                    <p class="service-desc">Recherche, sélection et gestion des profils qualifiés adaptés à vos besoins.</p>
+                    <a href="services/ressources-humaines.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 9 - Systèmes d'information -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="service-title">Systèmes d'information</h3>
+                    <p class="service-desc">Intégration de solutions informatiques adaptées pour améliorer la performance.</p>
+                    <a href="services/systemes-information.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- SERVICE 10 - Formations -->
+                <div class="service-item" data-aos="fade-up" data-aos-delay="450">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="service-title">Formations</h3>
+                    <p class="service-desc">Sessions de renforcement de capacités sur-mesure pour professionnels.</p>
+                    <a href="services/formations.html" class="service-link">
+                        Découvrir <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 pt-4">
+                <a href="services/index.html" class="btn btn-outline-dark btn-lg px-5 py-3 rounded-pill" style="border-width: 1px; border-color: #0A1F3E; color: #0A1F3E; background: transparent;">
+                    Voir tous nos services <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION CLIENTS
+         ======================================== -->
+    <section style="padding: 80px 0; background: white;">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge-premium">
+                        <i class="fas fa-handshake me-2"></i> RÉFÉRENCES
+                    </span>
+                    <h2 style="font-family: var(--font-serif); font-size: 2.8rem; font-weight: 600; color: #0A1F3E; margin-bottom: 1rem;">
+                        Ils nous font confiance
+                    </h2>
+                    <p style="color: #475569;">Plus de 50 entreprises accompagnées dans leur développement.</p>
+                </div>
+            </div>
+
+            <div class="clients-grid">
+                <div class="client-item">
+                    <img src="assets/img/clients/globe-trading.svg" alt="Globe Trading" class="client-logo">
+                </div>
+                <div class="client-item">
+                    <img src="assets/img/clients/trast-sarl.svg" alt="Trast SARL" class="client-logo">
+                </div>
+                <div class="client-item">
+                    <img src="assets/img/clients/africa-food-distribution.svg" alt="Africa Food Distribution" class="client-logo">
+                </div>
+                <div class="client-item">
+                    <img src="assets/img/clients/planet-hotel.svg" alt="Planet Hôtel" class="client-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CTA BANNER
+         ======================================== -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <span class="badge-premium badge-premium-light">
+                        <i class="fas fa-calendar-check me-2"></i> CONSULTATION
+                    </span>
+                    <h2 class="cta-title">
+                        Prêt à donner une impulsion stratégique à votre entreprise ?
+                    </h2>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 1.2rem; margin-bottom: 2.5rem;">
+                        Discutons de vos objectifs et des solutions adaptées à votre secteur.
+                    </p>
+                    <a href="contact.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill" style="background: white; color: #0A1F3E; font-weight: 600; border: none;">
+                        <i class="fas fa-handshake me-2"></i> Demander une consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div style="display: flex; align-items: baseline; gap: 0.2rem; margin-bottom: 1.5rem;">
+                        <span style="color: #0047AB; font-weight: 800; font-size: 1.8rem; letter-spacing: -0.5px;">K</span>
+                        <span style="color: #008080; font-weight: 800; font-size: 1.8rem; letter-spacing: -0.5px;">P</span>
+                        <span style="color: #6C757D; font-weight: 700; font-size: 1.8rem; letter-spacing: -0.5px; margin-left: 0.1rem;">Strategy</span>
+                        <span style="color: #E9ECEF; font-size: 0.9rem; font-weight: 400; margin-left: 0.3rem;">Sarl</span>
+                    </div>
+                    <p style="color: rgba(248,250,252,0.6); margin-bottom: 2rem; line-height: 1.8;">
+                        Cabinet pluridisciplinaire spécialisé dans l'ingénierie financière. Des professionnels aguerris pour une expertise de proximité.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" style="color: rgba(248,250,252,0.5);"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" style="color: rgba(248,250,252,0.5);"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: rgba(248,250,252,0.5);"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h5 style="color: white; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: 1px;">Liens</h5>
+                    <ul class="list-unstyled">
+                        <li style="margin-bottom: 0.8rem;"><a href="index.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Accueil</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="a-propos.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">À propos</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="personnel.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Notre équipe</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="actualites.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Actualités</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="contact.html" style="color: rgba(248,250,252,0.6); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5 style="color: white; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: 1px;">Services</h5>
+                    <ul class="list-unstyled">
+                        <li style="margin-bottom: 0.8rem;"><a href="services/accompagnement-financement.html">Accompagnement financement</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/audit-organisationnel.html">Audit organisationnel</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/audit-agios-bancaires.html">Audit des agios</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/audit-controle-interne.html">Audit & contrôle interne</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/fiscal-cnps-douane.html">Fiscal & CNPS/Douane</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/strategie-commerciale-marketing.html">Stratégie commerciale</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/supply-chain.html">Supply Chain</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/ressources-humaines.html">Ressources humaines</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/systemes-information.html">Systèmes d'information</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="services/formations.html">Formations</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5 style="color: white; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: 1px;">Contact</h5>
+                    <ul class="list-unstyled">
+                        <li style="color: rgba(248,250,252,0.6); margin-bottom: 1rem; display: flex;">
+                            <i class="fas fa-map-marker-alt me-2" style="color: #1E6F6F;"></i>
+                            <span>Akwa, ancienne pharmacie<br>Douala, Cameroun</span>
+                        </li>
+                        <li style="color: rgba(248,250,252,0.6); margin-bottom: 1rem;">
+                            <i class="fas fa-phone-alt me-2" style="color: #1E6F6F;"></i>
+                            <a href="tel:+237699658789" style="color: rgba(248,250,252,0.6); text-decoration: none;">+237 699 658 789</a>
+                        </li>
+                        <li style="color: rgba(248,250,252,0.6); margin-bottom: 1rem;">
+                            <i class="fas fa-envelope me-2" style="color: #1E6F6F;"></i>
+                            <a href="mailto:contact@kpstrategy.cm" style="color: rgba(248,250,252,0.6); text-decoration: none;">contact@kpstrategy.cm</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.06); margin: 3rem 0 2rem;">
+
+            <div class="row">
+                <div class="col text-center">
+                    <p style="color: rgba(248,250,252,0.4); font-size: 0.9rem;">
+                        © 2026 KP Strategy SARL — Tous droits réservés. | RC: DLA/2026/XXX | NIU: M0123456789A
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+# ============================================
+# ROBOTS.TXT - KP STRATEGY
+# Environnement : Production
+# Dernière modification : 14 février 2026
+# ============================================
+
+# --- RÈGLES POUR TOUS LES ROBOTS ---
+User-agent: *
+
+# --- AUTORISATIONS PRINCIPALES ---
+Allow: /
+Allow: /index.html
+Allow: /services/
+Allow: /a-propos.html
+Allow: /personnel.html
+Allow: /actualites.html
+Allow: /contact.html
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/img/
+
+# --- INTERDICTIONS SPÉCIFIQUES ---
+Disallow: /404.html
+Disallow: /client-space/
+Disallow: /assets/vendor/
+Disallow: /tmp/
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /.*\.json$
+Disallow: /.*\.xml$
+Disallow: /.*\.txt$
+
+# --- SITEMAPS ---
+Sitemap: https://kpstrategy.cm/sitemap.xml
+
+# --- DÉLAI D'EXPLORATION ---
+Crawl-delay: 2
+
+# --- HÔTE PRINCIPAL ---
+Host: https://kpstrategy.cm

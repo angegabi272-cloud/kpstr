@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+
+    <title>404 · Page non trouvée · KP Strategy</title>
+    <meta name="description" content="La page que vous recherchez n'existe pas ou a été déplacée. Retournez à l'accueil du site KP Strategy.">
+    <meta name="robots" content="noindex, follow">
+
+    <!-- FONTS PREMIUM -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BOOTSTRAP GRID ONLY -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- STYLES PERSONNALISÉS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+
+    <style>
+        /* ===== NAVIGATION REDESIGN ===== */
+        
+        .navbar {
+            background: rgba(10, 31, 62, 0.98);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 12px 0;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(30, 111, 111, 0.2);
+        }
+        
+        .navbar-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        
+        .navbar-brand-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-decoration: none;
+        }
+        
+        @media (min-width: 992px) {
+            .navbar-brand-wrapper {
+                flex-direction: row;
+                align-items: center;
+                gap: 1rem;
+            }
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo-img {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+        
+        .logo-text {
+            display: flex;
+            align-items: baseline;
+            gap: 0.2rem;
+        }
+        
+        .logo-k {
+            color: #0047AB;
+            font-weight: 800;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-p {
+            color: #008080;
+            font-weight: 800;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-strategy {
+            color: #6C757D;
+            font-weight: 700;
+            font-size: 1.6rem;
+            letter-spacing: -0.5px;
+            margin-left: 0.1rem;
+        }
+        
+        .logo-sarl {
+            color: #E9ECEF;
+            font-size: 0.8rem;
+            font-weight: 400;
+            margin-left: 0.3rem;
+        }
+        
+        .brand-description {
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.6);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 2px;
+            text-align: left;
+        }
+        
+        @media (min-width: 992px) {
+            .brand-description {
+                margin-top: 0;
+                margin-left: 0.5rem;
+                font-size: 0.65rem;
+            }
+        }
+        /* ===== BOUTON HAMBURGER À DROITE ===== */
+        
+        .navbar-toggler {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px 12px;
+            margin-left: auto;
+            order: 2;
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        .navbar-collapse {
+            flex-basis: 100%;
+            order: 3;
+        }
+        
+        @media (min-width: 992px) {
+            .navbar-toggler {
+                display: none;
+            }
+            .navbar-collapse {
+                flex-basis: auto;
+                order: 0;
+            }
+            .navbar-container {
+                flex-wrap: nowrap;
+            }
+        }
+        
+        .nav-link {
+            color: rgba(255, 255, 255, 0.8) !important;
+            font-weight: 500;
+            font-size: 0.85rem !important;
+            letter-spacing: 0.5px;
+            padding: 6px 14px !important;
+            margin: 0 2px;
+            border-radius: 30px;
+            transition: all 0.2s ease;
+            text-transform: uppercase;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: white !important;
+            background: rgba(30, 111, 111, 0.2);
+        }
+        
+        .dropdown-menu {
+            background: rgba(10, 31, 62, 0.98);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(30, 111, 111, 0.2);
+            border-radius: 12px;
+            padding: 8px;
+        }
+        
+        .dropdown-item {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        
+        .dropdown-item:hover {
+            background: rgba(30, 111, 111, 0.2);
+            color: white;
+        }
+        /* ===== RESPONSIVE NAVIGATION ===== */
+        
+        @media (max-width: 991px) {
+            .navbar {
+                padding: 10px 0;
+            }
+            .navbar-brand-wrapper {
+                width: auto;
+                max-width: calc(100% - 60px);
+            }
+            .logo-img {
+                height: 35px;
+            }
+            .logo-k,
+            .logo-p,
+            .logo-strategy {
+                font-size: 1.4rem;
+            }
+            .logo-sarl {
+                font-size: 0.7rem;
+            }
+            .brand-description {
+                font-size: 0.6rem;
+            }
+            .navbar-collapse {
+                background: rgba(10, 31, 62, 0.98);
+                border-radius: 16px;
+                padding: 16px;
+                margin-top: 16px;
+                border: 1px solid rgba(30, 111, 111, 0.2);
+            }
+            .nav-link {
+                padding: 10px 16px !important;
+                font-size: 0.9rem !important;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .logo-container {
+                gap: 0.3rem;
+            }
+            .logo-img {
+                height: 30px;
+            }
+            .logo-k,
+            .logo-p,
+            .logo-strategy {
+                font-size: 1.2rem;
+            }
+            .logo-sarl {
+                font-size: 0.6rem;
+            }
+            .brand-description {
+                font-size: 0.55rem;
+            }
+        }
+        /* ===== HERO 404 ===== */
+        
+        .hero-404 {
+            background: linear-gradient(145deg, rgba(10, 31, 62, 0.9), rgba(7, 22, 44, 0.85)), url('assets/img/hero/404-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+        }
+        
+        .number-404 {
+            font-family: var(--font-serif);
+            font-size: 12rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.08);
+            line-height: 1;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            white-space: nowrap;
+            pointer-events: none;
+        }
+        /* ===== BADGES PREMIUM SANS FOND ===== */
+        
+        .badge-premium {
+            display: inline-block;
+            color: #1E6F6F;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        
+        .badge-premium i {
+            margin-right: 0.5rem;
+            color: #1E6F6F;
+        }
+        
+        .badge-premium-light {
+            color: white;
+        }
+        
+        .badge-premium-light i {
+            color: white;
+        }
+        /* ===== ERROR CARD - SANS CADRE ===== */
+        
+        .error-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 24px;
+            box-shadow: none;
+            border: none;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .error-title {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            font-weight: 600;
+            color: #0A1F3E;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        @media (max-width: 768px) {
+            .error-card {
+                padding: 2rem;
+            }
+            .error-title {
+                font-size: 2.5rem;
+            }
+            .number-404 {
+                font-size: 8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .error-card {
+                padding: 1.5rem;
+            }
+            .error-title {
+                font-size: 2rem;
+            }
+            .number-404 {
+                font-size: 6rem;
+            }
+        }
+        /* ===== FOOTER MINIMAL ===== */
+        
+        .footer-minimal {
+            background: #0A1F3E;
+            padding: 30px 0;
+            border-top: 1px solid rgba(30, 111, 111, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVIGATION REDESIGN - IDENTIQUE À INDEX
+         ======================================== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container navbar-container">
+            <!-- Logo + Description -->
+            <a class="navbar-brand-wrapper" href="index.html">
+                <div class="logo-container">
+                    <img src="assets/img/logo/votre-logo.png" alt="KP Strategy" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-k">K</span>
+                        <span class="logo-p">P</span>
+                        <span class="logo-strategy">Strategy</span>
+                        <span class="logo-sarl">Sarl</span>
+                    </div>
+                </div>
+                <span class="brand-description">Ingénierie financière & conseil 360°</span>
+            </a>
+
+            <!-- BOUTON HAMBURGER - TOUJOURS À DROITE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="services/accompagnement-financement.html">Accompagnement au financement</a></li>
+                            <li><a class="dropdown-item" href="services/audit-organisationnel.html">Audit organisationnel</a></li>
+                            <li><a class="dropdown-item" href="services/audit-agios-bancaires.html">Audit des agios bancaires</a></li>
+                            <li><a class="dropdown-item" href="services/audit-controle-interne.html">Audit & contrôle interne</a></li>
+                            <li><a class="dropdown-item" href="services/fiscal-cnps-douane.html">Fiscal & CNPS/Douane</a></li>
+                            <li><a class="dropdown-item" href="services/strategie-commerciale-marketing.html">Stratégie commerciale & marketing</a></li>
+                            <li><a class="dropdown-item" href="services/supply-chain.html">Supply Chain</a></li>
+                            <li><a class="dropdown-item" href="services/ressources-humaines.html">Ressources humaines</a></li>
+                            <li><a class="dropdown-item" href="services/systemes-information.html">Systèmes d'information</a></li>
+                            <li><a class="dropdown-item" href="services/formations.html">Formations</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="a-propos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="personnel.html">Notre équipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-light rounded-pill px-4 btn-nav" href="client-space/login.html">
+                            <i class="fas fa-lock me-2"></i>Espace clients
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         SECTION 404
+         ======================================== -->
+    <section class="hero-404">
+        <div class="container position-relative">
+            <div class="number-404">404</div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="error-card text-center">
+                        <span class="badge-premium badge-premium-light d-inline-block mb-4" style="background: rgba(30,111,111,0.15); color: white; border: none; padding: 0.5rem 1.5rem;">
+                            <i class="fas fa-exclamation-triangle me-2"></i> ERREUR 404
+                        </span>
+                        <h1 class="error-title">
+                            Page non trouvée
+                        </h1>
+                        <p style="color: #475569; font-size: 1.2rem; margin-bottom: 2rem; line-height: 1.7;">
+                            La page que vous recherchez n'existe pas, a été déplacée ou est temporairement indisponible.
+                        </p>
+                        <div class="d-flex justify-content-center gap-3 flex-wrap">
+                            <a href="index.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill" style="background: #0A1F3E; border: none; font-weight: 600;">
+                                <i class="fas fa-home me-2"></i> Retour à l'accueil
+                            </a>
+                            <a href="contact.html" class="btn btn-outline-dark btn-lg px-5 py-3 rounded-pill" style="border-width: 1px; border-color: #0A1F3E; color: #0A1F3E; background: transparent; font-weight: 600;">
+                                <i class="fas fa-envelope me-2"></i> Nous contacter
+                            </a>
+                        </div>
+                        <div class="mt-5 pt-3">
+                            <p style="color: #64748B; margin-bottom: 0;">
+                                <i class="fas fa-search me-2" style="color: #1E6F6F;"></i> Vous pouvez également consulter nos
+                                <a href="services/index.html" style="color: #1E6F6F; font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; transition: all 0.3s ease;">services</a> ou notre
+                                <a href="actualites.html" style="color: #1E6F6F; font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; transition: all 0.3s ease;">actualité</a>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER MINIMAL
+         ======================================== -->
+    <footer class="footer-minimal">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <p style="color: rgba(255,255,255,0.5); margin-bottom: 0; font-size: 0.9rem;">
+                        © 2026 KP Strategy SARL — Tous droits réservés.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+
+</html>
